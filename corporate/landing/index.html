@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nice Lojistik | E-ticaret Fulfillment ve Depolama – Teklif Alın</title>
+<meta name="claude:search" content="Nice Lojistik için e-ticaret fulfillment, depolama ve taşımacılık teklif sayfası. Ziyaretçi depo ve operasyon fotoğraflarını görür, hizmetleri ve süreci inceler, üç adımlı formla teklif talebi hazırlar. Lacivert ve turuncu tonlarında, depo raf sistemlerinden ilham alan kurumsal bir lojistik landing page prototipidir.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Pazaryeri entegrasyonlu fulfillment, sigortalı depolama ve Türkiye geneli taşımacılık. Arnavutköy depomuzdan e-ticaret siparişlerinizi çıkaralım. Teklif alın.">
+<meta name="theme-color" content="#0A0E27">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0A0E27; --ink2:#10153a; --navy:#1D2362; --blue:#0BBBEF; --cyan:#4DD0F5;
+  --beam:#FF7A3D; --beam-d:#E5601F; --paper:#F6F7FC; --line:#E3E6F3; --txt:#2B2F4A; --mute:#5B607F;
+  --r:18px; --ff-d:'Bricolage Grotesque','Inter',system-ui,sans-serif; --ff:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--ff);color:var(--txt);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+h1,h2,h3{font-family:var(--ff-d);line-height:1.08;letter-spacing:-.02em;color:var(--ink)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--navy)}
+.eyebrow::before{content:"";width:28px;height:3px;background:var(--beam);border-radius:2px}
+.dark .eyebrow{color:var(--cyan)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:14px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-beam{background:var(--beam);color:var(--ink);box-shadow:0 10px 30px -10px rgba(255,122,61,.7)}
+.btn-beam:hover{background:#ff8d58;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* header */
+.topbar{background:#05071a;color:#c9cdea;font-size:13px}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding:8px 0;flex-wrap:wrap}
+.topbar a{text-decoration:none}.topbar a:hover{color:#fff}
+header.site{position:sticky;top:0;z-index:50;background:rgba(10,14,39,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+header.site img,footer img{filter:brightness(0) invert(1)}
+header.site img{height:38px;width:auto}
+.hd-actions{display:flex;align-items:center;gap:10px}
+.hd-link{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:10px 14px;border-radius:10px}
+.hd-link:hover{background:rgba(255,255,255,.08)}
+.hd-link svg{width:18px;height:18px}
+.hd-actions .btn{min-height:44px;padding:0 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;color:#fff;background:var(--ink);isolation:isolate;overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:-2;background:url(../assets/img/hero.jpg) center/cover;transform:scale(1.06);animation:drift 18s ease-out forwards}
+@keyframes drift{to{transform:scale(1)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(7,10,31,.96) 0%,rgba(10,14,39,.88) 42%,rgba(29,35,98,.55) 100%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;z-index:1;background:repeating-linear-gradient(90deg,var(--blue) 0 56px,var(--beam) 56px 112px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center;padding:72px 0 88px}
+.hero h1{color:#fff;font-size:clamp(38px,5.4vw,68px);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--beam)}
+.hero .lead{margin-top:22px;font-size:clamp(17px,1.6vw,20px);color:#d5d9f2;max-width:560px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.proof{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:34px;padding-top:26px;border-top:1px solid rgba(255,255,255,.16);list-style:none}
+.proof li{display:flex;align-items:center;gap:10px;font-size:14.5px;color:#e8ebff;font-weight:500}
+.proof svg{width:20px;height:20px;color:var(--cyan);flex:none}
+
+/* form */
+.qcard{background:#fff;color:var(--txt);border-radius:24px;padding:28px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);position:relative}
+.qcard .tag{display:inline-block;background:#EAF8FE;color:#0A5F80;font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:99px;letter-spacing:.02em}
+.qcard h2{font-size:26px;margin:12px 0 6px}
+.qcard .note{font-size:14px;color:var(--mute);line-height:1.5}
+.qcard .note b{color:var(--ink)}
+.steps{display:flex;gap:8px;margin:20px 0 22px}
+.steps i{flex:1;height:6px;border-radius:4px;background:var(--line);position:relative;overflow:hidden}
+.steps i::after{content:"";position:absolute;inset:0;background:var(--navy);transform:scaleX(0);transform-origin:left;transition:transform .45s}
+.steps i.on::after{transform:scaleX(1)}
+.steps i.cur::after{background:var(--beam)}
+.step-label{font-size:13px;font-weight:600;color:var(--mute);margin:-8px 0 14px}
+.fstep{display:none;animation:fin .4s}
+.fstep.show{display:block}
+@keyframes fin{from{opacity:0;transform:translateX(14px)}}
+.fld{margin-bottom:14px}
+.fld label,.fld legend{display:block;font-size:14px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.fld .opt{font-weight:400;color:var(--mute)}
+.fld input[type=text],.fld input[type=tel],.fld input[type=email],.fld input[type=url],.fld select,.fld textarea{width:100%;min-height:50px;padding:12px 14px;border:1.5px solid #CDD2E8;border-radius:12px;background:#fff;font-size:16px;transition:border .2s,box-shadow .2s}
+.fld textarea{min-height:84px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:0;border-color:var(--blue);box-shadow:0 0 0 4px rgba(11,187,239,.18)}
+.fld.err input,.fld.err select,.fld.err textarea{border-color:#C62828}
+.errmsg{display:none;color:#B3261E;font-size:13px;font-weight:600;margin-top:5px}
+.fld.err .errmsg{display:block}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+fieldset{border:0;min-width:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{margin:0;position:relative;cursor:pointer}
+.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.chips span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid #CDD2E8;border-radius:12px;font-size:14.5px;font-weight:500;color:var(--txt);transition:all .18s;background:#fff}
+.chips input:checked+span{background:var(--navy);border-color:var(--navy);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--cyan);outline-offset:2px}
+.chips label:hover span{border-color:var(--navy)}
+.fld.err .chips span{border-color:#C62828}
+.kvkk{display:flex;gap:12px;align-items:flex-start;font-size:13.5px;color:var(--mute);line-height:1.5;cursor:pointer}
+.kvkk input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--navy)}
+.kvkk a{color:var(--navy);font-weight:600}
+.fnav{display:flex;gap:10px;margin-top:20px}
+.fnav .btn{flex:1}
+.btn-back{background:#fff;border:1.5px solid #CDD2E8;color:var(--ink);flex:0 0 auto!important;padding:0 20px}
+.btn-next{background:var(--navy);color:#fff}
+.btn-next:hover{background:#2a3290}
+.fsmall{margin-top:12px;font-size:12.5px;color:var(--mute);text-align:center}
+.done{display:none;text-align:center;padding:8px 4px}
+.done.show{display:block;animation:fin .5s}
+.done .ok{width:68px;height:68px;border-radius:50%;background:#E4F7EC;color:#157347;display:grid;place-items:center;margin:0 auto 16px}
+.done .ok svg{width:34px;height:34px}
+.done h3{font-size:26px}
+.done p{margin:10px 0 18px;color:var(--mute)}
+.done .proto{font-size:12.5px;background:#FFF4E5;color:#8A4B00;border-radius:10px;padding:10px 12px;margin-top:14px}
+.sumlist{list-style:none;text-align:left;background:var(--paper);border-radius:12px;padding:14px 16px;font-size:14px;display:grid;gap:6px}
+.sumlist b{color:var(--ink)}
+
+/* sections */
+section{position:relative}
+.sec{padding:104px 0}
+.sec-head{max-width:760px;margin-bottom:56px}
+.sec-head h2{font-size:clamp(32px,4vw,52px);font-weight:800;margin-top:14px}
+.sec-head p{margin-top:16px;font-size:18px;color:var(--mute)}
+.dark{background:var(--ink);color:#c9cdea}
+.dark h2,.dark h3{color:#fff}
+.dark .sec-head p{color:#aab0d6}
+
+/* advantages */
+.adv{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:center}
+.adv-photo{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/4.6;box-shadow:0 40px 70px -40px rgba(10,14,39,.6)}
+.adv-photo img{width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.adv-photo figcaption{position:absolute;left:16px;bottom:16px;right:16px;background:rgba(10,14,39,.86);backdrop-filter:blur(8px);color:#fff;border-radius:14px;padding:14px 18px;font-size:14px;display:flex;gap:12px;align-items:center}
+.adv-photo figcaption svg{width:22px;height:22px;color:var(--beam);flex:none}
+.advlist{list-style:none;counter-reset:a}
+.advlist li{counter-increment:a;display:grid;grid-template-columns:64px 1fr;gap:6px 18px;padding:22px 0;border-top:1px solid var(--line)}
+.advlist li:last-child{border-bottom:1px solid var(--line)}
+.advlist li::before{content:counter(a,decimal-leading-zero);font-family:var(--ff-d);font-weight:800;font-size:34px;color:var(--navy);grid-row:span 2;line-height:1;opacity:.28;transition:opacity .3s,color .3s}
+.advlist li:hover::before{opacity:1;color:var(--beam-d)}
+.advlist h3{font-size:21px}
+.advlist p{color:var(--mute);font-size:15.5px}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+.svc-big{grid-column:span 6;position:relative;min-height:380px;border-radius:24px;overflow:hidden;color:#fff;display:flex;align-items:flex-end;padding:30px;isolation:isolate}
+.svc-big img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .8s}
+.svc-big:hover img{transform:scale(1.05)}
+.svc-big::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,14,39,.1) 20%,rgba(10,14,39,.92))}
+.svc-big h3{color:#fff;font-size:30px}
+.svc-big p{color:#d7dbf5;margin-top:8px;max-width:440px}
+.svc-big .k{position:absolute;top:22px;left:30px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:var(--beam);color:var(--ink);padding:5px 12px;border-radius:99px}
+.svc-rows{grid-column:span 12;display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px;margin-top:14px}
+.svc-row{display:grid;grid-template-columns:48px 1fr auto;gap:16px;align-items:center;padding:22px 4px;border-bottom:1px solid #2b3170}
+.svc-row .ic{width:48px;height:48px;border-radius:14px;background:rgba(77,208,245,.12);color:var(--cyan);display:grid;place-items:center}
+.svc-row .ic svg{width:24px;height:24px}
+.svc-row h3{font-size:19px}
+.svc-row p{font-size:14.5px;color:#aab0d6;margin-top:2px}
+.svc-row .go{color:var(--beam);font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap}
+.svc-row .go:hover{text-decoration:underline}
+.sec.dark-sec{background:linear-gradient(180deg,var(--ink),#0d1233)}
+
+/* process */
+.proc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
+.pline{position:relative;padding-left:44px;list-style:none}
+.pline::before{content:"";position:absolute;left:15px;top:8px;bottom:8px;width:4px;background:var(--line);border-radius:3px}
+.pline::after{content:"";position:absolute;left:15px;top:8px;width:4px;height:var(--p,0%);max-height:calc(100% - 16px);background:linear-gradient(var(--blue),var(--beam));border-radius:3px;transition:height .15s linear}
+.pline li{position:relative;padding:0 0 38px}
+.pline li:last-child{padding-bottom:0}
+.pline .dot{position:absolute;left:-44px;top:0;width:34px;height:34px;border-radius:50%;background:#fff;border:3px solid var(--line);display:grid;place-items:center;font-weight:800;font-size:14px;color:var(--mute);transition:all .35s}
+.pline li.on .dot{border-color:var(--beam);background:var(--beam);color:var(--ink)}
+.pline h3{font-size:22px}
+.pline p{margin-top:6px;color:var(--mute)}
+.proc-photo{border-radius:28px;overflow:hidden;position:relative;aspect-ratio:1/1;box-shadow:0 40px 70px -40px rgba(10,14,39,.6)}
+.proc-photo img{width:100%;height:100%;object-fit:cover}
+.proc-photo span{position:absolute;right:16px;top:16px;background:rgba(10,14,39,.86);color:#fff;font-size:13px;padding:8px 14px;border-radius:99px}
+
+/* logos */
+.integ{background:var(--paper)}
+.lgrid{display:grid;grid-template-columns:repeat(8,1fr);gap:14px}
+.lgrid div{background:#fff;border:1px solid var(--line);border-radius:16px;height:84px;display:grid;place-items:center;padding:16px 18px;transition:transform .25s,box-shadow .25s}
+.lgrid div:hover{transform:translateY(-4px);box-shadow:0 18px 30px -18px rgba(29,35,98,.5)}
+.lgrid img{max-height:40px;max-width:100%;width:auto;object-fit:contain}
+.refs .lgrid{grid-template-columns:repeat(4,1fr)}
+.refs .lgrid div{height:110px}
+.refs .lgrid img{max-height:56px}
+.lgrid .dk{background:var(--navy);border-color:var(--navy)}
+.refnote{margin-top:22px;color:var(--mute);font-size:14px}
+
+/* contact */
+.contact{background:var(--ink);color:#fff;overflow:hidden}
+.contact::before{content:"";position:absolute;inset:0;background:url(../assets/img/about.jpg) center/cover;opacity:.16}
+.contact .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:60px;align-items:center;padding:100px 0}
+.contact h2{color:#fff;font-size:clamp(32px,4vw,52px);font-weight:800}
+.contact .lead{margin-top:16px;color:#c9cdea;font-size:18px;max-width:520px}
+.ct-list{display:grid;gap:14px}
+.ct{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:18px 22px;text-decoration:none;color:#fff;transition:background .2s,transform .2s}
+.ct:hover{background:rgba(255,255,255,.13);transform:translateX(4px)}
+.ct .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;flex:none}
+.ct .ic svg{width:24px;height:24px}
+.ct small{display:block;font-size:12.5px;color:#aab0d6;font-weight:500}
+.ct b{font-size:19px;font-family:var(--ff-d)}
+.ct.wa .ic{background:#25D366;color:#06351a}
+.ct.ph .ic{background:var(--cyan);color:var(--ink)}
+.ct.ad .ic{background:rgba(255,255,255,.14)}
+.hours{font-size:14px;color:#aab0d6;margin-top:6px}
+footer{background:#05071a;color:#8d93bd;font-size:13.5px;padding:34px 0 96px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer a{color:#c9cdea}
+footer img{height:30px;width:auto}
+
+/* floating */
+.fab{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;color:#06351a;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.5);transition:transform .2s}
+.fab:hover{transform:scale(1.08)}
+.fab svg{width:32px;height:32px}
+.fab::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:ping 2.4s infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+.mbar{display:none}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+}
+
+/* responsive */
+@media (max-width:1020px){
+  .hero .wrap{grid-template-columns:1fr;gap:40px;padding:48px 0 64px}
+  .adv,.proc,.contact .wrap{grid-template-columns:1fr;gap:40px}
+  .adv-photo{aspect-ratio:16/10}
+  .proc-photo{aspect-ratio:16/10;order:-1}
+  .svc-big{grid-column:span 12;min-height:320px}
+  .svc-rows{grid-template-columns:1fr}
+  .lgrid{grid-template-columns:repeat(4,1fr)}
+  .sec{padding:72px 0}
+}
+@media (max-width:640px){
+  .topbar{display:none}
+  .hd-link span{display:none}
+  .hd-actions .btn{padding:0 14px;font-size:14px}
+  header.site .wrap{height:64px}header.site img{height:32px}
+  .row2{grid-template-columns:1fr}
+  .qcard{padding:22px 18px;border-radius:20px}
+  .lgrid{grid-template-columns:repeat(3,1fr);gap:10px}
+  .lgrid div{height:68px;padding:10px}
+  .refs .lgrid{grid-template-columns:repeat(2,1fr)}
+  .advlist li{grid-template-columns:48px 1fr}
+  .advlist li::before{font-size:26px}
+  .svc-row{grid-template-columns:44px 1fr}
+  .svc-row .go{grid-column:2}
+  .fab{display:none}
+  .mbar{display:grid;grid-template-columns:.75fr 1.25fr 1.1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(10,14,39,.96);backdrop-filter:blur(12px);border-top:1px solid rgba(255,255,255,.12)}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:12px;font-weight:700;font-size:14px;text-decoration:none;color:#fff;background:rgba(255,255,255,.1)}
+  .mbar a svg{width:18px;height:18px}
+  .mbar .wa{background:#25D366;color:#06351a}
+  .mbar .q{background:var(--beam);color:var(--ink)}
+  footer{padding-bottom:110px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.5A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 1 1-4.2 15.03l-.3-.18-3.1.89.9-3.02-.2-.31A8.1 8.1 0 0 1 12.04 3.8Zm-3 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.92 2.5 1.05 2.67c.13.17 1.8 2.86 4.45 3.9 2.2.87 2.65.7 3.13.65.48-.04 1.54-.63 1.76-1.24.22-.6.22-1.13.15-1.24-.06-.11-.24-.17-.5-.3-.26-.13-1.54-.76-1.78-.85-.24-.09-.41-.13-.59.13-.17.26-.67.85-.82 1.02-.15.17-.3.2-.57.07-.26-.13-1.1-.4-2.1-1.3-.77-.69-1.3-1.55-1.45-1.8-.15-.26-.02-.4.12-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.33-.02-.46-.07-.13-.59-1.4-.8-1.92-.2-.5-.42-.43-.59-.44h-.5Z"/></symbol>
+  <symbol id="i-ph" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-chk" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-arr" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6L12 3Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m9 12 2.2 2.2L15.5 10"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m3 7.5 9-4.5 9 4.5v9L12 21l-9-4.5v-9Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m3 7.5 9 4.5 9-4.5M12 12v9"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M2 6h11v10H2zM13 9h4.5L21 12.5V16h-8"/><circle cx="6.5" cy="17.5" r="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="17.5" r="2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="6" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol>
+</svg>
+
+<div class="topbar"><div class="wrap">
+  <span>Ömerli Mah. Gülce Sok. No:1 Hadımköy – Arnavutköy / İstanbul</span>
+  <span><a href="tel:+908504730787">0850 473 07 87</a> &nbsp;·&nbsp; Pazartesi–Cumartesi 08:00–18:00</span>
+</div></div>
+
+<header class="site"><div class="wrap">
+  <a href="#top" aria-label="Nice Lojistik ana sayfa"><img src="../assets/img/logo.png" alt="Nice Lojistik" width="140" height="38"></a>
+  <div class="hd-actions">
+    <a class="hd-link" href="tel:+908504730787"><svg><use href="#i-ph"/></svg><span>0850 473 07 87</span></a>
+    <a class="hd-link" href="https://wa.me/905455737532" target="_blank" rel="noopener"><svg style="color:#25D366"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+    <a class="btn btn-beam" href="#teklif">Teklif Al</a>
+  </div>
+</div></header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg" role="img" aria-label="Nice Lojistik Arnavutköy deposunda palet rafları"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow" style="color:var(--cyan)">E-ticaret lojistiği · Arnavutköy / İstanbul</span>
+      <h1 style="margin-top:18px">Siparişleriniz <em>depomuzdan</em> çıksın, siz satışa odaklanın.</h1>
+      <p class="lead">Pazaryeri entegrasyonlu fulfillment, sigortalı depolama ve Türkiye geneli taşımacılık. Tek ortak, tek operasyon, net bir teklif.</p>
+      <div class="hero-cta">
+        <a class="btn btn-beam" href="#teklif">Ücretsiz teklif iste <svg><use href="#i-arr"/></svg></a>
+        <a class="btn btn-ghost" href="https://wa.me/905455737532" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> WhatsApp ile yazın</a>
+      </div>
+      <ul class="proof">
+        <li><svg><use href="#i-chk"/></svg>10+ yıllık deneyim</li>
+        <li><svg><use href="#i-shield"/></svg>Güvenlikli, yangın alarmlı depo</li>
+        <li><svg><use href="#i-clock"/></svg>24 saat içinde dönüş</li>
+      </ul>
+    </div>
+
+    <!-- FORM -->
+    <div class="qcard" id="teklif">
+      <div id="formArea">
+        <span class="tag">Teklif talebi · e-ticaret işletmeleri için</span>
+        <h2>Lojistik teklifinizi hazırlayalım</h2>
+        <p class="note">Bu form <b>lojistik hizmeti almak isteyen işletmeler</b> içindir. İş başvurusu veya CV için kullanılmaz.</p>
+        <div class="steps" aria-hidden="true"><i class="cur"></i><i></i><i></i></div>
+        <p class="step-label" id="stepLabel" aria-live="polite">Adım 1 / 3 · İletişim bilgileriniz</p>
+
+        <form id="qf" novalidate>
+          <div class="fstep show" data-step="1">
+            <div class="fld"><label for="f-name">Ad soyad</label><input type="text" id="f-name" name="name" autocomplete="name" required><div class="errmsg">Lütfen adınızı ve soyadınızı yazın.</div></div>
+            <div class="fld"><label for="f-company">Firma veya marka adı</label><input type="text" id="f-company" name="company" autocomplete="organization" required><div class="errmsg">Firma veya marka adını yazın.</div></div>
+            <div class="row2">
+              <div class="fld"><label for="f-phone">Telefon</label><input type="tel" id="f-phone" name="phone" inputmode="tel" autocomplete="tel" placeholder="05xx xxx xx xx" required><div class="errmsg">Geçerli bir telefon numarası girin.</div></div>
+              <div class="fld"><label for="f-mail">E-posta</label><input type="email" id="f-mail" name="email" autocomplete="email" required><div class="errmsg">Geçerli bir e-posta girin.</div></div>
+            </div>
+          </div>
+
+          <div class="fstep" data-step="2">
+            <div class="fld"><label for="f-site">Web sitesi veya mağaza adresi</label><input type="url" id="f-site" name="site" inputmode="url" placeholder="https://" required><div class="errmsg">Mağaza veya site adresinizi yazın.</div></div>
+            <fieldset class="fld" id="g-plat"><legend>Satış yaptığınız platformlar <span class="opt">(birden fazla seçebilirsiniz)</span></legend>
+              <div class="chips" data-group="platform"></div><div class="errmsg">En az bir platform seçin.</div></fieldset>
+            <fieldset class="fld" id="g-orders"><legend>Aylık ortalama sipariş sayısı</legend>
+              <div class="chips" data-group="orders"></div><div class="errmsg">Sipariş aralığını seçin.</div></fieldset>
+          </div>
+
+          <div class="fstep" data-step="3">
+            <fieldset class="fld" id="g-svc"><legend>İhtiyaç duyduğunuz hizmet</legend>
+              <div class="chips" data-group="service"></div><div class="errmsg">En az bir hizmet seçin.</div></fieldset>
+            <div class="fld"><label for="f-store">Depolama ihtiyacı</label>
+              <select id="f-store" name="storage"><option value="">Seçiniz</option><option>Palet bazlı depolama</option><option>Raf / koli bazlı depolama</option><option>Henüz net değil, görüşmek istiyorum</option><option>Depolama gerekmiyor</option></select></div>
+            <div class="fld"><label for="f-note">Ek açıklamalar <span class="opt">(isteğe bağlı)</span></label><textarea id="f-note" name="note" placeholder="Ürün tipi, ortalama paket boyutu, özel paketleme beklentisi…"></textarea></div>
+            <div class="fld" id="g-kvkk"><label class="kvkk" for="f-kvkk"><input type="checkbox" id="f-kvkk"><span>Kişisel verilerimin teklif hazırlanması amacıyla işlenmesine ilişkin <a href="https://nicelojistik.com/tr/kvkk-aydinlatma-metni" target="_blank" rel="noopener">KVKK aydınlatma metnini</a> okudum ve onaylıyorum.</span></label><div class="errmsg">Devam etmek için KVKK onayı gereklidir.</div></div>
+          </div>
+
+          <div class="fnav">
+            <button type="button" class="btn btn-back" id="bBack" hidden>Geri</button>
+            <button type="button" class="btn btn-next" id="bNext">Devam <svg><use href="#i-arr"/></svg></button>
+            <button type="submit" class="btn btn-beam" id="bSend" hidden>Teklif talebini gönder</button>
+          </div>
+          <p class="fsmall">Yaklaşık 1 dakika sürer. Ücretsiz ve bağlayıcı değildir.</p>
+        </form>
+      </div>
+
+      <div class="done" id="done" role="status">
+        <div class="ok"><svg><use href="#i-chk"/></svg></div>
+        <h3>Talebiniz hazır</h3>
+        <p>Ekibimiz bilgilerinizi inceleyip sizinle iletişime geçecek.</p>
+        <ul class="sumlist" id="sum"></ul>
+        <a class="btn btn-beam" style="margin-top:16px;width:100%" href="https://wa.me/905455737532" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> Hızlanmak için WhatsApp'tan yazın</a>
+        <p class="proto"><b>Prototip bilgisi:</b> Bu sayfa tasarım önizlemesidir. Girdiğiniz hiçbir bilgi gönderilmedi veya kaydedilmedi.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ADVANTAGES -->
+<section class="sec" id="avantaj">
+  <div class="wrap adv">
+    <figure class="adv-photo rv">
+      <img src="../assets/img/about.jpg" alt="Nice Lojistik Arnavutköy depo binası" loading="lazy">
+      <figcaption><svg><use href="#i-pin"/></svg><span><b>Arnavutköy / Hadımköy deposu</b><br>İstanbul'un lojistik koridorunda, güvenlikli ve yangın alarmlı tesis.</span></figcaption>
+    </figure>
+    <div>
+      <div class="sec-head rv" style="margin-bottom:28px"><span class="eyebrow">Neden Nice Lojistik</span>
+        <h2>Büyürken kontrolü kaybetmeyin.</h2></div>
+      <ul class="advlist">
+        <li class="rv"><h3>Pazaryeri entegrasyonlu WMS</h3><p>Siparişler pazaryerlerinden depo yazılımına otomatik düşer; stok ve sipariş durumunu tek yerden izlersiniz.</p></li>
+        <li class="rv" style="--d:.08s"><h3>Aynı gün kargolama</h3><p>Zamanında kesilen siparişler aynı gün kargoya verilir. Teslimat performansınız pazaryerinde puanınıza yansır.</p></li>
+        <li class="rv" style="--d:.16s"><h3>Sigortalı, güvenlikli depolama</h3><p>Yangın alarmlı depoda 7/24 kamera ve güvenlik sistemiyle, sigorta güvencesinde saklama.</p></li>
+        <li class="rv" style="--d:.24s"><h3>Stok takibi ve envanter raporu</h3><p>Giren, çıkan ve rafta bekleyen ürünler raporlanır. Markalı kutu ve özel paketleme seçenekleri sunulur.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec dark dark-sec" id="hizmetler">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Hizmetler</span>
+      <h2>Depodan teslimata tek çatı.</h2>
+      <p>E-ticaret operasyonunuzun her halkası için ihtiyacınız kadarını seçin.</p></div>
+    <div class="svc">
+      <a class="svc-big rv" href="#teklif" style="text-decoration:none"><img src="../assets/img/hero.jpg" alt="Depoda palet rafları ve paketlenmiş ürünler" loading="lazy" style="object-position:75% 72%">
+        <span class="k">Öne çıkan</span><div><h3>Fulfillment</h3><p>Ürün kabulünden kargolamaya; sipariş alma, paketleme ve gönderim sizin adınıza yönetilir.</p></div></a>
+      <a class="svc-big rv" href="#teklif" style="--d:.1s;text-decoration:none"><img src="../assets/img/svc-depolama.jpg" alt="Raf sistemlerinde depolanan ürünler" loading="lazy">
+        <div><h3>Lojistik depolama</h3><p>Bireysel ve kurumsal alanlar, gelişmiş stok yönetimi, sigortalı saklama.</p></div></a>
+      <div class="svc-rows">
+        <div class="svc-row rv"><span class="ic"><svg><use href="#i-truck"/></svg></span><div><h3>Komple taşımacılık (FTL)</h3><p>Aracın tamamı tek yüke. Aktarmasız, direkt teslimat.</p></div><a class="go" href="#teklif">Teklif al →</a></div>
+        <div class="svc-row rv" style="--d:.06s"><span class="ic"><svg><use href="#i-layers"/></svg></span><div><h3>Parsiyel taşımacılık</h3><p>Küçük ve orta yükler için konsolide sevkiyat.</p></div><a class="go" href="#teklif">Teklif al →</a></div>
+        <div class="svc-row rv"><span class="ic"><svg><use href="#i-route"/></svg></span><div><h3>Dedike taşımacılık</h3><p>İşletmenize tahsisli araç, rota optimizasyonu ve GPS takip.</p></div><a class="go" href="#teklif">Teklif al →</a></div>
+        <div class="svc-row rv" style="--d:.06s"><span class="ic"><svg><use href="#i-box"/></svg></span><div><h3>Dağıtım hizmetleri</h3><p>Depodan Türkiye geneline planlı dağıtım ve raporlama.</p></div><a class="go" href="#teklif">Teklif al →</a></div>
+        <div class="svc-row rv"><span class="ic"><svg><use href="#i-globe"/></svg></span><div><h3>Yurtdışı nakliye · ihracat yükleme</h3><p>20', 40' ve 40' HC konteyner yükleme, gümrük süreçlerinde destek.</p></div><a class="go" href="#teklif">Teklif al →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec" id="surec">
+  <div class="wrap proc">
+    <div>
+      <div class="sec-head rv" style="margin-bottom:36px"><span class="eyebrow">Fulfillment nasıl işler</span>
+        <h2>Ürün kapıdan girer, sipariş kapıdan çıkar.</h2></div>
+      <ol class="pline" id="pline">
+        <li><span class="dot">1</span><h3>Ürün kabul</h3><p>Ürünleriniz depoya sayılarak kabul edilir, stoğunuza işlenir.</p></li>
+        <li><span class="dot">2</span><h3>Sipariş işleme</h3><p>Pazaryeri entegrasyonu ile gelen siparişler otomatik olarak depoya aktarılır.</p></li>
+        <li><span class="dot">3</span><h3>Paketleme</h3><p>Siparişler özel paketleme ve markalı kutu seçenekleriyle hazırlanır.</p></li>
+        <li><span class="dot">4</span><h3>Kargolama ve takip</h3><p>Paketler kargoya verilir; gönderi takibi ve envanter raporu size açık kalır.</p></li>
+      </ol>
+    </div>
+    <figure class="proc-photo rv"><img src="../assets/img/svc-fulfillment.jpg" alt="El terminaliyle barkod okutma" loading="lazy" style="object-position:55% 50%"><span>Barkodlu, izlenebilir operasyon</span></figure>
+  </div>
+</section>
+
+<!-- INTEGRATIONS -->
+<section class="sec integ" id="entegrasyon">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Entegrasyonlar</span>
+      <h2>Sattığınız her yerle bağlantılı.</h2>
+      <p>Yurtiçi ve yurtdışı pazaryerleri ile e-ticaret altyapıları. Listede olmayan platform için bizimle konuşun.</p></div>
+    <div class="lgrid" id="intg"></div>
+  </div>
+</section>
+
+<!-- REFERENCES -->
+<section class="sec refs" id="referans">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Referanslar</span>
+      <h2>Birçok sektörden markanın lojistik ortağı.</h2></div>
+    <div class="lgrid" id="refs"></div>
+    <p class="refnote">Referans bilgileri nicelojistik.com sitesinden alınmıştır.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="iletisim">
+  <div class="wrap">
+    <div class="rv">
+      <span class="eyebrow" style="color:var(--cyan)">İletişim</span>
+      <h2 style="margin-top:14px">Önce konuşalım, sonra karar verin.</h2>
+      <p class="lead">Aylık sipariş hacminizi ve ürün tipinizi anlatın; size uygun fulfillment ve taşıma modelini birlikte netleştirelim.</p>
+      <div class="hero-cta"><a class="btn btn-beam" href="#teklif">Teklif formuna git <svg><use href="#i-arr"/></svg></a></div>
+    </div>
+    <div class="ct-list rv" style="--d:.1s">
+      <a class="ct wa" href="https://wa.me/905455737532" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-wa"/></svg></span><span><small>WhatsApp</small><b>+90 545 573 75 32</b></span></a>
+      <a class="ct ph" href="tel:+908504730787"><span class="ic"><svg><use href="#i-ph"/></svg></span><span><small>Telefon</small><b>0850 473 07 87</b></span></a>
+      <a class="ct ph" href="tel:+902128790787"><span class="ic"><svg><use href="#i-ph"/></svg></span><span><small>Telefon</small><b>0212 879 07 87</b></span></a>
+      <div class="ct ad"><span class="ic"><svg><use href="#i-pin"/></svg></span><span><small>Depo ve ofis</small><b style="font-size:16px">Ömerli Mah. Gülce Sok. No:1<br>Hadımköy – Arnavutköy / İstanbul</b><div class="hours">Pazartesi – Cumartesi · 08:00 – 18:00</div></span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <img src="../assets/img/logo.png" alt="Nice Lojistik" width="110" height="30">
+  <span>© 2026 Nice Lojistik İnşaat Sanayi ve Ticaret Limited Şirketi · info@nicelojistik.com</span>
+  <span><a href="https://nicelojistik.com/tr/kvkk-aydinlatma-metni" target="_blank" rel="noopener">KVKK</a> · <a href="https://nicelojistik.com/tr/cerez-politikasi" target="_blank" rel="noopener">Çerez politikası</a> · <a href="https://nicelojistik.com/" target="_blank" rel="noopener">nicelojistik.com</a></span>
+</div></footer>
+
+<a class="fab" href="https://wa.me/905455737532" target="_blank" rel="noopener" aria-label="WhatsApp ile yazın"><svg><use href="#i-wa"/></svg></a>
+<nav class="mbar" aria-label="Hızlı iletişim">
+  <a href="tel:+908504730787"><svg><use href="#i-ph"/></svg>Ara</a>
+  <a class="wa" href="https://wa.me/905455737532" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+  <a class="q" href="#teklif">Teklif Al</a>
+</nav>
+
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* logos */
+  var intg=[['ticimax.webp','Ticimax'],['trendyol.webp','Trendyol'],['hepsiburada.webp','Hepsiburada'],['n11.webp','N11'],['amazontr.webp','Amazon Türkiye'],['ciceksepeti.png','Çiçeksepeti'],['shopify.webp','Shopify'],['ikas.webp','İkas'],['tsoft.webp','T-Soft'],['woocommerce.png','WooCommerce'],['etsy.webp','Etsy'],['ebay.webp','eBay'],['amazon.webp','Amazon'],['walmart.svg','Walmart'],['wayfair.webp','Wayfair'],['shipstation.webp','ShipStation']];
+  var refs=[['lcw.webp','LC Waikiki'],['isna.webp','İsna Tekstil'],['taha.webp','Taha Giyim'],['cotton.png','Cotton Fabric',1],['ekw.webp','EKW'],['sps.png','SPS',1],['havuz.png','Havuz Deposu'],['olivante.webp','Olivante']];
+  function fill(id,list,dir){document.getElementById(id).innerHTML=list.map(function(x,i){return '<div class="rv'+(x[2]?' dk':'')+'" style="--d:'+(i%8*.04)+'s"><img src="../assets/'+dir+'/'+x[0]+'" alt="'+x[1]+'" loading="lazy"></div>'}).join('')}
+  fill('intg',intg,'int');fill('refs',refs,'ref');
+
+  /* chips */
+  var data={platform:['Trendyol','Hepsiburada','Amazon','N11','Çiçeksepeti','Shopify','Ticimax','İkas','T-Soft','WooCommerce','Etsy / eBay','Kendi sitem','Diğer'],
+            orders:['0–100','100–500','500–1.000','1.000–5.000','5.000+'],
+            service:['Fulfillment','Lojistik depolama','Parsiyel taşıma','Komple (FTL)','Dedike taşıma','Dağıtım','İhracat / yurtdışı']};
+  document.querySelectorAll('.chips').forEach(function(c){
+    var g=c.dataset.group,type=g==='orders'?'radio':'checkbox';
+    c.innerHTML=data[g].map(function(v,i){var id='c-'+g+'-'+i;return '<label for="'+id+'"><input type="'+type+'" id="'+id+'" name="'+g+'" value="'+v+'"><span>'+v+'</span></label>'}).join('');
+  });
+
+  /* form */
+  var steps=[].slice.call(document.querySelectorAll('.fstep')),cur=0;
+  var bar=[].slice.call(document.querySelectorAll('.steps i'));
+  var labels=['Adım 1 / 3 · İletişim bilgileriniz','Adım 2 / 3 · Satış kanallarınız','Adım 3 / 3 · İhtiyacınız'];
+  var bBack=document.getElementById('bBack'),bNext=document.getElementById('bNext'),bSend=document.getElementById('bSend');
+  function show(n){cur=n;steps.forEach(function(s,i){s.classList.toggle('show',i===n)});
+    bar.forEach(function(b,i){b.classList.toggle('on',i<n);b.classList.toggle('cur',i===n)});
+    document.getElementById('stepLabel').textContent=labels[n];
+    bBack.hidden=n===0;bNext.hidden=n===2;bSend.hidden=n!==2;}
+  function bad(el,on){var f=el.closest('.fld');if(f)f.classList.toggle('err',on);return !on}
+  function val(n){var ok=true,$=function(i){return document.getElementById(i)};
+    if(n===0){
+      ok=bad($('f-name'),$('f-name').value.trim().split(/\s+/).length<2)&&ok;
+      ok=bad($('f-company'),$('f-company').value.trim().length<2)&&ok;
+      ok=bad($('f-phone'),$('f-phone').value.replace(/\D/g,'').length<10)&&ok;
+      ok=bad($('f-mail'),!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test($('f-mail').value.trim()))&&ok;
+    }else if(n===1){
+      var u=$('f-site').value.trim();ok=bad($('f-site'),!/^(https?:\/\/)?[^\s.]+\.[^\s]{2,}$/.test(u))&&ok;
+      ok=bad($('g-plat'),!document.querySelector('input[name=platform]:checked'))&&ok;
+      ok=bad($('g-orders'),!document.querySelector('input[name=orders]:checked'))&&ok;
+    }else{
+      ok=bad($('g-svc'),!document.querySelector('input[name=service]:checked'))&&ok;
+      ok=bad($('g-kvkk'),!$('f-kvkk').checked)&&ok;
+    }
+    if(!ok){var e=steps[n].querySelector('.err input,.err select,.err textarea');if(e)e.focus()}
+    return ok}
+  bNext.onclick=function(){if(val(cur)){show(cur+1);document.getElementById('teklif').scrollIntoView({block:'nearest'})}};
+  bBack.onclick=function(){show(cur-1)};
+  document.getElementById('qf').addEventListener('input',function(e){var f=e.target.closest('.fld');if(f)f.classList.remove('err')});
+  document.getElementById('qf').addEventListener('submit',function(e){
+    e.preventDefault();if(!val(2))return;
+    var q=function(n){return [].map.call(document.querySelectorAll('input[name='+n+']:checked'),function(x){return x.value}).join(', ')};
+    var rows=[['Firma',document.getElementById('f-company').value],['Platformlar',q('platform')],['Aylık sipariş',q('orders')],['Hizmet',q('service')]];
+    var ul=document.getElementById('sum');ul.innerHTML='';
+    rows.forEach(function(r){var li=document.createElement('li');var b=document.createElement('b');b.textContent=r[0]+': ';li.appendChild(b);li.appendChild(document.createTextNode(r[1]));ul.appendChild(li)});
+    document.getElementById('formArea').hidden=true;document.getElementById('done').classList.add('show');
+    document.getElementById('teklif').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});
+  });
+
+  /* reveal */
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+  new MutationObserver(function(){document.querySelectorAll('.rv:not(.in)').forEach(function(el){io.observe(el)})}).observe(document.body,{childList:true,subtree:true});
+
+  /* process line */
+  var pl=document.getElementById('pline'),items=[].slice.call(pl.children);
+  function upd(){var r=pl.getBoundingClientRect(),h=innerHeight,p=(h*.6-r.top)/r.height;p=Math.max(0,Math.min(1,p));
+    pl.style.setProperty('--p',(p*100)+'%');
+    items.forEach(function(li){var t=li.getBoundingClientRect().top;li.classList.toggle('on',t<h*.62)})}
+  if(reduce){pl.style.setProperty('--p','100%');items.forEach(function(l){l.classList.add('on')})}
+  else{addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()}
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

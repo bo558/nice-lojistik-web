@@ -1,0 +1,6 @@
+# Ham indirilen orijinaller (5 MB+ png) ve benim oluşturmadığım klasör
+/assets/
+/deck/
+_m.html
+*.log
+*.pdf
