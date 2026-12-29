@@ -65,6 +65,20 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:13px}
 .fmt-gonderi{background:#fff;color:var(--navy);border:1px solid var(--navy)}
 .field p.visual{font:600 16px/1.55 var(--display);background:var(--navy);color:#fff;border-radius:10px;padding:14px 16px;border-bottom:5px solid var(--cyan)}
 [hidden]{display:none!important}
+.group{grid-column:1/-1;font-size:22px;margin-top:8px}
+.shoot{grid-column:1/-1;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--cyan);border-radius:10px;padding:14px 20px}
+.shoot h3{color:var(--navy);font-size:15px}
+.shoot ul,.creative ul{padding-left:18px}
+.vid{grid-column:1/-1}
+.hook{background:#FFF1EA;border-radius:10px;padding:14px 16px}
+.hook p{font:800 22px/1.3 var(--display);color:var(--navy);text-wrap:balance}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.col{display:flex;flex-direction:column;gap:16px;min-width:0}
+.scenes{list-style:none;margin-top:6px}
+.scenes li{border-left:3px solid var(--cyan);padding:0 0 12px 12px}
+.scenes li:last-child{padding-bottom:0}
+.when{display:block;font-size:12px;font-weight:600;color:var(--navy);font-variant-numeric:tabular-nums}
+@media (max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -216,132 +230,136 @@ Teslimat noktası sayınızı ve sıklığı yazın.
 </section>
 <section id="sosyal" role="tabpanel" aria-labelledby="t2">
 <nav class="jump" aria-label="İçeriklere git"><a href="#icerik-1" aria-label="İçerik 1">1</a><a href="#icerik-2" aria-label="İçerik 2">2</a><a href="#icerik-3" aria-label="İçerik 3">3</a><a href="#icerik-4" aria-label="İçerik 4">4</a><a href="#icerik-5" aria-label="İçerik 5">5</a><a href="#icerik-6" aria-label="İçerik 6">6</a><a href="#icerik-7" aria-label="İçerik 7">7</a><a href="#icerik-8" aria-label="İçerik 8">8</a><a href="#icerik-9" aria-label="İçerik 9">9</a><a href="#icerik-10" aria-label="İçerik 10">10</a></nav>
-<div class="note"><strong>4 Reels, 4 carousel ve 2 gönderi.</strong>İçerikler bilgi veren ve bir operasyon sorununu çözen konulardan oluşur. Çekimlerde gerçek depo ve sevkiyat görüntüleri kullanılmasını öneriyoruz.</div>
+<div class="note"><strong>5 Reels/video, 3 carousel ve 2 statik gönderi.</strong>Videolar Nice Lojistik deposunda drone ve kamera ile çekilecek şekilde planlandı. Süreler ve sahneler çekim gününe göre uyarlanabilir.</div>
 <div class="grid">
-<article class="card" id="icerik-1">
-<header><span class="num">01</span><div><h2>Depoya ürün göndermeden önce hazırlık</h2><p class="aud">Instagram · LinkedIn</p></div><span class="fmt fmt-carousel">Carousel</span></header>
-<div class="field"><div class="fh"><h3>Görsel üzerindeki metin</h3><button type="button" class="copy" data-target="g1" aria-label="1. içerik: görsel üzerindeki metin kopyala">Kopyala</button></div><p id="g1" class="visual">Kapak: Ürününüz depoya gelmeden önce
+<h2 class="group">Reels / Video (5)</h2>
+<div class="shoot"><h3>Depo çekim günü için öneriler</h3><ul><li>Beş video aynı çekim gününde planlanabilir: önce drone planları, sonra kamera sahneleri.</li><li>Tüm görüntüler dikey (9:16) kullanıma uygun çekilmeli; yazılar için üstte ve altta boşluk bırakılmalı.</li><li>Depo içi uçuş, pervane korumalı küçük drone ve deneyimli pilotla, boşaltılmış koridorda yapılmalı.</li><li>Dış çekimlerden önce bölgenin uçuş izni durumu kontrol edilmeli.</li><li>Görüntüde yer alacak çalışanlardan onay alınmalı; müşteri adı, adresi ve kargo etiketleri gizlenmeli.</li></ul></div>
+<article class="card vid" id="icerik-1">
+<header><span class="num">01</span><div><h2>Bir siparişin depodaki yolculuğu</h2><p class="aud">Instagram · LinkedIn · 30 saniye</p></div><span class="fmt fmt-reels">Reels</span></header>
+<div class="hook"><div class="field"><div class="fh"><h3>Açılış cümlesi (hook)</h3><button type="button" class="copy" data-target="h1" aria-label="1. içerik: açılış cümlesi (hook) kopyala">Kopyala</button></div><p id="h1" class="hooktext">“Satın al” butonuna basıldı. Peki sonra ne oluyor?</p></div></div>
+<div class="cols"><div class="col"><div class="field"><div class="fh"><h3>Konuşma metni</h3><button type="button" class="copy" data-target="k1" aria-label="1. içerik: konuşma metni kopyala">Kopyala</button></div><p id="k1" class="main">Sipariş depo ekranına düşer. Ürün, raf adresinden toplanır. Barkodu okutulur ve siparişle eşleştirilir. Ürüne uygun kutuya yerleştirilir, etiketi yapıştırılır. Artık kargoya hazır. Siz satışla ilgilenirken siparişin yolculuğu burada devam eder.</p></div><div class="field"><div class="fh"><h3>Ekran yazıları</h3><button type="button" class="copy" data-target="g1" aria-label="1. içerik: ekran yazıları kopyala">Kopyala</button></div><p id="g1" class="visual">Sipariş geldi.
+Raftan toplandı.
+Kontrol edildi.
+Paketlendi.
+Kargoya hazır.</p></div><div class="field"><div class="fh"><h3>Kapanış mesajı</h3><button type="button" class="copy" data-target="z1" aria-label="1. içerik: kapanış mesajı kopyala">Kopyala</button></div><p id="z1" class="head">Siparişiniz yolda, operasyonunuz düzende. Firmanız için teklif alın.</p></div><div class="field"><div class="fh"><h3>Paylaşım açıklaması</h3><button type="button" class="copy" data-target="p1" aria-label="1. içerik: paylaşım açıklaması kopyala">Kopyala</button></div><p id="p1" class="main">“Siparişiniz alındı” mesajından sonra depoda neler olur? Tek bir siparişi raftan kargo teslimine kadar takip ettik.
+
+#Fulfillment #ETicaretLojistiği #Depo</p></div></div><div class="col"><div class="field"><h3>Sahne akışı</h3><ol class="scenes"><li><span class="when">0–3 sn · Drone</span>Depo koridorunda raflar arasında ileri doğru akan uçuş. Açılış cümlesi ekranda.</li><li><span class="when">3–8 sn · Kamera</span>Ekrana düşen sipariş, ardından toplama listesine yakın plan.</li><li><span class="when">8–14 sn · Kamera</span>Raftan ürün alma. Raf etiketi ve barkod okuma yakın planı.</li><li><span class="when">14–22 sn · Kamera</span>Paketleme masasında üstten çekim: kutu, koruyucu dolgu, bant, etiket.</li><li><span class="when">22–26 sn · Kamera</span>Kolinin kargo alanına bırakılması.</li><li><span class="when">26–30 sn · Drone</span>Paketleme alanından yukarı yükselip deponun genelini gösteren plan. Logo ve kapanış mesajı.</li></ol></div><div class="creative"><h3>Çekim önerileri</h3><ul><li>Aynı sipariş tüm sahnelerde izlenmeli; koli gözle takip edilebilmeli.</li><li>Paketleme masası için tripodla tam üstten açı kullanın.</li><li>Barkod okuma sesi ve bant sesi ortam sesi olarak kaydedilsin.</li></ul></div></div></div>
+<button type="button" class="copy all" data-card="icerik-1">Senaryonun tamamını kopyala</button>
+</article>
+<article class="card vid" id="icerik-2">
+<header><span class="num">02</span><div><h2>“O ürün hangi rafta?”</h2><p class="aud">Instagram · LinkedIn · 25 saniye</p></div><span class="fmt fmt-reels">Reels</span></header>
+<div class="hook"><div class="field"><div class="fh"><h3>Açılış cümlesi (hook)</h3><button type="button" class="copy" data-target="h2" aria-label="2. içerik: açılış cümlesi (hook) kopyala">Kopyala</button></div><p id="h2" class="hooktext">Ürün sistemde var. Peki rafta nerede?</p></div></div>
+<div class="cols"><div class="col"><div class="field"><div class="fh"><h3>Konuşma metni</h3><button type="button" class="copy" data-target="k2" aria-label="2. içerik: konuşma metni kopyala">Kopyala</button></div><p id="k2" class="main">Stok ekranda görünüyor ama kimse ürünü bulamıyorsa, sorun rafta değil kayıttadır. Her ürünün bir adresi olmalı: koridor, raf, göz. Ürün yerine konurken de alınırken de barkodu okutulur. Böylece aramak yerine doğrudan gidilir.</p></div><div class="field"><div class="fh"><h3>Ekran yazıları</h3><button type="button" class="copy" data-target="g2" aria-label="2. içerik: ekran yazıları kopyala">Kopyala</button></div><p id="g2" class="visual">Ürün depoda.
+Ama nerede?
+Her ürüne bir adres:
+raf, göz, barkod.</p></div><div class="field"><div class="fh"><h3>Kapanış mesajı</h3><button type="button" class="copy" data-target="z2" aria-label="2. içerik: kapanış mesajı kopyala">Kopyala</button></div><p id="z2" class="head">Her ürünün bir adresi olsun. Depo düzeninizi birlikte planlayalım.</p></div><div class="field"><div class="fh"><h3>Paylaşım açıklaması</h3><button type="button" class="copy" data-target="p2" aria-label="2. içerik: paylaşım açıklaması kopyala">Kopyala</button></div><p id="p2" class="main">Stok sistemde görünüyor ama rafta bulunamıyorsa sorun kayıttadır. Raf adresi ve barkodla çalışan bir düzende arama yerini doğrulamaya bırakır.
+
+#StokYönetimi #DepoYönetimi</p></div></div><div class="col"><div class="field"><h3>Sahne akışı</h3><ol class="scenes"><li><span class="when">0–3 sn · Kamera</span>Karışık kolilerin arasında ürün arayan eller (kurgu sahne). Açılış cümlesi ekranda.</li><li><span class="when">3–6 sn · Drone</span>Düzenli raf sıralarına yukarıdan geçiş: karışıklıktan düzene.</li><li><span class="when">6–12 sn · Kamera</span>Raf etiketine yakın plan; koridor, raf ve göz bilgisi yazı olarak belirir.</li><li><span class="when">12–18 sn · Kamera</span>Ürünün rafa yerleştirilip barkodunun okutulması.</li><li><span class="when">18–25 sn · Kamera</span>Personelin doğrudan doğru rafa yürüyüp ürünü alması. Logo ve kapanış mesajı.</li></ol></div><div class="creative"><h3>Çekim önerileri</h3><ul><li>Karışık sahne müşteri ürünüyle değil, boş veya temsili kolilerle kurgulansın.</li><li>İki sahne arasında renk ve ışık farkı yaratmayın; fark düzenden anlaşılsın.</li><li>Yürüyüş sahnesi sabitleyici (gimbal) ile arkadan çekilsin.</li></ul></div></div></div>
+<button type="button" class="copy all" data-card="icerik-2">Senaryonun tamamını kopyala</button>
+</article>
+<article class="card vid" id="icerik-3">
+<header><span class="num">03</span><div><h2>Araç gelmeden yük hazır</h2><p class="aud">Instagram · LinkedIn · 30 saniye</p></div><span class="fmt fmt-reels">Reels</span></header>
+<div class="hook"><div class="field"><div class="fh"><h3>Açılış cümlesi (hook)</h3><button type="button" class="copy" data-target="h3" aria-label="3. içerik: açılış cümlesi (hook) kopyala">Kopyala</button></div><p id="h3" class="hooktext">Araç kapıda. Yükünüz hazır mı?</p></div></div>
+<div class="cols"><div class="col"><div class="field"><div class="fh"><h3>Konuşma metni</h3><button type="button" class="copy" data-target="k3" aria-label="3. içerik: konuşma metni kopyala">Kopyala</button></div><p id="k3" class="main">Depo ayrı, nakliye ayrı planlandığında biri diğerini bekler. Sevkiyat listesi baştan netse ürünler toplanır, paletlenir ve yükleme alanında sıraya girer. Araç yanaştığında iş yalnızca yüklemektir. Depolama ve taşımayı aynı planda yürütün.</p></div><div class="field"><div class="fh"><h3>Ekran yazıları</h3><button type="button" class="copy" data-target="g3" aria-label="3. içerik: ekran yazıları kopyala">Kopyala</button></div><p id="g3" class="visual">Araç kapıda.
+Yük hazır mı?
+Depo ve sevkiyat
+aynı planda olunca.</p></div><div class="field"><div class="fh"><h3>Kapanış mesajı</h3><button type="button" class="copy" data-target="z3" aria-label="3. içerik: kapanış mesajı kopyala">Kopyala</button></div><p id="z3" class="head">Depo ve sevkiyat tek planda. Mevcut düzeninizi birlikte değerlendirelim.</p></div><div class="field"><div class="fh"><h3>Paylaşım açıklaması</h3><button type="button" class="copy" data-target="p3" aria-label="3. içerik: paylaşım açıklaması kopyala">Kopyala</button></div><p id="p3" class="main">Bekleyen araç, çoğu zaman depo ile taşıma ayrı takvimlerle çalıştığında ortaya çıkar. Depolama, sipariş hazırlama ve taşımayı tek planda yürütmek bu kopukluğu azaltır.
+
+#Depolama #Nakliye #TedarikZinciri</p></div></div><div class="col"><div class="field"><h3>Sahne akışı</h3><ol class="scenes"><li><span class="when">0–3 sn · Drone</span>Dış çekim: yükleme alanına yanaşan araca tepeden bakış. Açılış cümlesi ekranda.</li><li><span class="when">3–8 sn · Kamera</span>Bekleyen boş rampa ve saate bakan sürücü (kısa kurgu).</li><li><span class="when">8–15 sn · Kamera</span>Sevkiyat listesinin kontrolü ve paletlerin streçlenmesi.</li><li><span class="when">15–22 sn · Kamera</span>Forkliftle paletlerin yükleme alanında sıraya dizilmesi; alçak açı.</li><li><span class="when">22–27 sn · Kamera</span>Paletlerin araca yüklenmesi, kapıların kapanması.</li><li><span class="when">27–30 sn · Drone</span>Aracın depodan ayrılışını takip eden yükselen plan. Logo ve kapanış mesajı.</li></ol></div><div class="creative"><h3>Çekim önerileri</h3><ul><li>Araç yanaşması ve ayrılışı ikişer kez çekilip en akıcı olanı seçilsin.</li><li>Plakalar ve sevk belgelerindeki bilgiler bulanıklaştırılsın.</li><li>Forklift sahnelerinde çekim ekibi güvenli mesafede ve sabit noktada dursun.</li></ul></div></div></div>
+<button type="button" class="copy all" data-card="icerik-3">Senaryonun tamamını kopyala</button>
+</article>
+<article class="card vid" id="icerik-4">
+<header><span class="num">04</span><div><h2>Paletlemede sık yapılan hatalar</h2><p class="aud">Instagram · LinkedIn · 35 saniye</p></div><span class="fmt fmt-reels">Reels</span></header>
+<div class="hook"><div class="field"><div class="fh"><h3>Açılış cümlesi (hook)</h3><button type="button" class="copy" data-target="h4" aria-label="4. içerik: açılış cümlesi (hook) kopyala">Kopyala</button></div><p id="h4" class="hooktext">Hasar bazen yolda değil, palette başlar.</p></div></div>
+<div class="cols"><div class="col"><div class="field"><div class="fh"><h3>Konuşma metni</h3><button type="button" class="copy" data-target="k4" aria-label="4. içerik: konuşma metni kopyala">Kopyala</button></div><p id="k4" class="main">Ağır koli alta, hafif koli üste. Koliler paletin dışına taşmamalı. Arada boşluk kalırsa yük kayar. Streç, yükü palete de bağlamalı. Etiketler dışarı bakmalı ki yük açılmadan okunabilsin. Beş küçük kontrol, sevkiyatı büyük ölçüde güvene alır.</p></div><div class="field"><div class="fh"><h3>Ekran yazıları</h3><button type="button" class="copy" data-target="g4" aria-label="4. içerik: ekran yazıları kopyala">Kopyala</button></div><p id="g4" class="visual">Kapak: Hasar çoğu zaman yolda değil, palette başlar
+2: Ağır koli üstte
+3: Paletten taşan koli
+4: Arada boşluk bırakan dizilim
+5: Palete bağlanmamış streç
+6: Etiketi içe bakan koli</p></div><div class="field"><div class="fh"><h3>Kapanış mesajı</h3><button type="button" class="copy" data-target="z4" aria-label="4. içerik: kapanış mesajı kopyala">Kopyala</button></div><p id="z4" class="head">Yükünüz palette güvende başlasın. Sevkiyat için teklif alın.</p></div><div class="field"><div class="fh"><h3>Paylaşım açıklaması</h3><button type="button" class="copy" data-target="p4" aria-label="4. içerik: paylaşım açıklaması kopyala">Kopyala</button></div><p id="p4" class="main">Doğru paletleme, yükün araçta ve rafta güvenle durmasını sağlar. Her hatanın karşısında doğrusunu gösterdik. Sevkiyat ekibinizle paylaşın.
+
+#Paletleme #Sevkiyat #LojistikBilgisi</p></div></div><div class="col"><div class="field"><h3>Sahne akışı</h3><ol class="scenes"><li><span class="when">0–3 sn · Kamera</span>Eğik dizilmiş palete hızlı yakınlaşma (kurgu sahne). Açılış cümlesi ekranda.</li><li><span class="when">3–10 sn · Kamera</span>Ağır koli altta: ekranı ikiye bölerek yanlış ve doğru dizilim.</li><li><span class="when">10–16 sn · Kamera</span>Taşan koli ve aradaki boşlukların yakın planı, ardından düzeltilmiş hali.</li><li><span class="when">16–24 sn · Kamera</span>Streçin paletten başlayarak sarılması; alçak ve yakın açı.</li><li><span class="when">24–29 sn · Kamera</span>Dışa bakan etiketler ve barkod okutma.</li><li><span class="when">29–35 sn · Drone</span>Hazır palet sıralarının üzerinden geçiş. Logo ve kapanış mesajı.</li></ol></div><div class="creative"><h3>Çekim önerileri</h3><ul><li>Yanlış dizilimler boş kolilerle kurulsun; çekim sırasında devrilme riski yaratılmasın.</li><li>Doğru ve yanlış sahneleri aynı açıdan, kamera yerinden oynamadan çekin.</li><li>Her kontrol maddesi ekranda numarayla görünsün.</li></ul></div></div></div>
+<button type="button" class="copy all" data-card="icerik-4">Senaryonun tamamını kopyala</button>
+</article>
+<article class="card vid" id="icerik-5">
+<header><span class="num">05</span><div><h2>Konteyner yüklemeden önce</h2><p class="aud">LinkedIn · Instagram · 30 saniye</p></div><span class="fmt fmt-reels">Reels</span></header>
+<div class="hook"><div class="field"><div class="fh"><h3>Açılış cümlesi (hook)</h3><button type="button" class="copy" data-target="h5" aria-label="5. içerik: açılış cümlesi (hook) kopyala">Kopyala</button></div><p id="h5" class="hooktext">İlk koli girmeden önce bu konteyner kontrol edildi mi?</p></div></div>
+<div class="cols"><div class="col"><div class="field"><div class="fh"><h3>Konuşma metni</h3><button type="button" class="copy" data-target="k5" aria-label="5. içerik: konuşma metni kopyala">Kopyala</button></div><p id="k5" class="main">İhracat yüklemesi kontrolle başlar. Zemin ve duvarlar temiz mi? İçeriden ışık sızan bir delik var mı? Kapı contaları sağlam mı? İstif planı hazır mı? Yükleme bitince kapılar kapanır, mühür takılır ve numarası kaydedilir.</p></div><div class="field"><div class="fh"><h3>Ekran yazıları</h3><button type="button" class="copy" data-target="g5" aria-label="5. içerik: ekran yazıları kopyala">Kopyala</button></div><p id="g5" class="visual">Yüklemeden önce bakın:
+Zemin ve duvarlar temiz mi?
+Işık sızdıran delik var mı?
+Kapılar ve contalar sağlam mı?
+İstif planı hazır mı?
+Mühür numarası kaydedildi mi?</p></div><div class="field"><div class="fh"><h3>Kapanış mesajı</h3><button type="button" class="copy" data-target="z5" aria-label="5. içerik: kapanış mesajı kopyala">Kopyala</button></div><p id="z5" class="head">İhracat yüklemenizi planlı yapalım. Firmanız için teklif alın.</p></div><div class="field"><div class="fh"><h3>Paylaşım açıklaması</h3><button type="button" class="copy" data-target="p5" aria-label="5. içerik: paylaşım açıklaması kopyala">Kopyala</button></div><p id="p5" class="main">İhracat yüklemesinde kontrol, ilk koli içeri girmeden başlar. Konteynerin durumunu, istif planını ve mühür kaydını yükleme öncesinde netleştirin.
+
+#İhracat #KonteynerYükleme #Lojistik</p></div></div><div class="col"><div class="field"><h3>Sahne akışı</h3><ol class="scenes"><li><span class="when">0–3 sn · Drone</span>Dış çekim: açık konteynere tepeden yaklaşan plan. Açılış cümlesi ekranda.</li><li><span class="when">3–9 sn · Kamera</span>Konteynerin içine yürüyüş; zemin ve duvar kontrolü.</li><li><span class="when">9–13 sn · Kamera</span>Kapı contasına ve kilit kollarına yakın plan.</li><li><span class="when">13–22 sn · Kamera</span>İstif planına bakılması ve kolilerin yerleştirilmesi; hızlandırılmış çekim.</li><li><span class="when">22–26 sn · Kamera</span>Kapıların kapanması ve mühür takılması.</li><li><span class="when">26–30 sn · Drone</span>Yükleme alanından yükselerek uzaklaşma. Logo ve kapanış mesajı.</li></ol></div><div class="creative"><h3>Çekim önerileri</h3><ul><li>Gerçek bir yükleme gününe denk getirin; hızlandırılmış çekim için sabit tripod kullanın.</li><li>Konteyner numarası, mühür numarası ve müşteri markaları görünmesin.</li><li>Konteyner içinde ek ışık kullanın; giriş ile iç ortam arasında pozlama farkı yüksek olur.</li></ul></div></div></div>
+<button type="button" class="copy all" data-card="icerik-5">Senaryonun tamamını kopyala</button>
+</article>
+<h2 class="group">Carousel (3)</h2>
+<article class="card" id="icerik-6">
+<header><span class="num">06</span><div><h2>Depoya ürün göndermeden önce hazırlık</h2><p class="aud">Instagram · LinkedIn</p></div><span class="fmt fmt-carousel">Carousel</span></header>
+<div class="field"><div class="fh"><h3>Görsel üzerindeki metin</h3><button type="button" class="copy" data-target="g6" aria-label="6. içerik: görsel üzerindeki metin kopyala">Kopyala</button></div><p id="g6" class="visual">Kapak: Ürününüz depoya gelmeden önce
 2: Ürün listeniz ve stok kodlarınız hazır mı?
 3: Her varyantın ayrı barkodu var mı?
 4: Koli içi adetler etiketlendi mi?
 5: Kırılacak ve hassas ürünler belirtildi mi?
 6: Geliş günü ve araç bilgisi paylaşıldı mı?</p></div>
-<div class="field"><div class="fh"><h3>Paylaşım açıklaması</h3><button type="button" class="copy" data-target="p1" aria-label="1. içerik: paylaşım açıklaması kopyala">Kopyala</button></div><p id="p1" class="main">Düzenli bir depo operasyonu, ürün kapıya gelmeden başlar. Stok kodu, barkod ve koli bilgisi baştan netse sayım ve raflama da sorunsuz ilerler. Bu listeyi ilk sevkiyatınızdan önce kaydedin.
+<div class="field"><div class="fh"><h3>Paylaşım açıklaması</h3><button type="button" class="copy" data-target="p6" aria-label="6. içerik: paylaşım açıklaması kopyala">Kopyala</button></div><p id="p6" class="main">Düzenli bir depo operasyonu, ürün kapıya gelmeden başlar. Stok kodu, barkod ve koli bilgisi baştan netse sayım ve raflama da sorunsuz ilerler. Bu listeyi ilk sevkiyatınızdan önce kaydedin.
 
 #Fulfillment #Depolama #ETicaret</p></div>
-<div class="creative"><h3>Görsel / video konsepti</h3><p>Lacivert zemin, her sayfada tek soru ve işaret kutusu. Son sayfada Nice logosu ve “Hazırlığı birlikte yapalım” çağrısı.</p></div>
+<div class="creative"><h3>Görsel konsepti</h3><p>Lacivert zemin, her sayfada tek soru ve işaret kutusu. Son sayfada Nice logosu ve “Hazırlığı birlikte yapalım” çağrısı.</p></div>
 </article>
-<article class="card" id="icerik-2">
-<header><span class="num">02</span><div><h2>Bir siparişin depodaki yolculuğu</h2><p class="aud">Instagram · LinkedIn</p></div><span class="fmt fmt-reels">Reels</span></header>
-<div class="field"><div class="fh"><h3>Görsel üzerindeki metin</h3><button type="button" class="copy" data-target="g2" aria-label="2. içerik: görsel üzerindeki metin kopyala">Kopyala</button></div><p id="g2" class="visual">Sipariş geldi.
-Raftan toplandı.
-Kontrol edildi.
-Paketlendi.
-Kargoya hazır.</p></div>
-<div class="field"><div class="fh"><h3>Paylaşım açıklaması</h3><button type="button" class="copy" data-target="p2" aria-label="2. içerik: paylaşım açıklaması kopyala">Kopyala</button></div><p id="p2" class="main">“Siparişiniz alındı” mesajından sonra depoda neler olur? Tek bir siparişi raftan kargo teslimine kadar takip ettik.
-
-#Fulfillment #ETicaretLojistiği #Depo</p></div>
-<div class="creative"><h3>Görsel / video konsepti</h3><p>20–30 saniyelik dikey video. Gerçek depoda tek siparişi kesintisiz izleyen çekim: ekrandaki sipariş, raf, barkod okuma, paketleme masası, kargo alanı.</p></div>
-</article>
-<article class="card" id="icerik-3">
-<header><span class="num">03</span><div><h2>Kendi deponuz mu, dış kaynak mı?</h2><p class="aud">Instagram · LinkedIn</p></div><span class="fmt fmt-carousel">Carousel</span></header>
-<div class="field"><div class="fh"><h3>Görsel üzerindeki metin</h3><button type="button" class="copy" data-target="g3" aria-label="3. içerik: görsel üzerindeki metin kopyala">Kopyala</button></div><p id="g3" class="visual">Kapak: Depoyu kendiniz mi yönetmelisiniz?
+<article class="card" id="icerik-7">
+<header><span class="num">07</span><div><h2>Kendi deponuz mu, dış kaynak mı?</h2><p class="aud">Instagram · LinkedIn</p></div><span class="fmt fmt-carousel">Carousel</span></header>
+<div class="field"><div class="fh"><h3>Görsel üzerindeki metin</h3><button type="button" class="copy" data-target="g7" aria-label="7. içerik: görsel üzerindeki metin kopyala">Kopyala</button></div><p id="g7" class="visual">Kapak: Depoyu kendiniz mi yönetmelisiniz?
 2: Kirayı düşük satış ayında da ödüyor musunuz?
 3: Kampanyada ek alan ve ek el gerekiyor mu?
 4: Stok sayımı satışı durduruyor mu?
 5: Ekibinizin ne kadar zamanı paketlemeye gidiyor?
 6: Cevaplar “evet” ise seçenekleri karşılaştırma zamanı.</p></div>
-<div class="field"><div class="fh"><h3>Paylaşım açıklaması</h3><button type="button" class="copy" data-target="p3" aria-label="3. içerik: paylaşım açıklaması kopyala">Kopyala</button></div><p id="p3" class="main">Kendi deposunu yönetmek her firma için yanlış değil. Doğru karar, kira dışındaki kalemleri de hesaba katınca ortaya çıkar. Dört soruyla kendi durumunuzu değerlendirin.
+<div class="field"><div class="fh"><h3>Paylaşım açıklaması</h3><button type="button" class="copy" data-target="p7" aria-label="7. içerik: paylaşım açıklaması kopyala">Kopyala</button></div><p id="p7" class="main">Kendi deposunu yönetmek her firma için yanlış değil. Doğru karar, kira dışındaki kalemleri de hesaba katınca ortaya çıkar. Dört soruyla kendi durumunuzu değerlendirin.
 
 #Depolama #OperasyonYönetimi #KOBİ</p></div>
-<div class="creative"><h3>Görsel / video konsepti</h3><p>Sade karar rehberi: büyük soru, altında küçük ikon. Son sayfada iki sütunlu özet (kendi depo / dış kaynak).</p></div>
+<div class="creative"><h3>Görsel konsepti</h3><p>Sade karar rehberi: büyük soru, altında küçük ikon. Son sayfada iki sütunlu özet (kendi depo / dış kaynak).</p></div>
 </article>
-<article class="card" id="icerik-4">
-<header><span class="num">04</span><div><h2>“O ürün hangi rafta?”</h2><p class="aud">Instagram · LinkedIn</p></div><span class="fmt fmt-reels">Reels</span></header>
-<div class="field"><div class="fh"><h3>Görsel üzerindeki metin</h3><button type="button" class="copy" data-target="g4" aria-label="4. içerik: görsel üzerindeki metin kopyala">Kopyala</button></div><p id="g4" class="visual">Ürün depoda.
-Ama nerede?
-Her ürüne bir adres:
-raf, göz, barkod.</p></div>
-<div class="field"><div class="fh"><h3>Paylaşım açıklaması</h3><button type="button" class="copy" data-target="p4" aria-label="4. içerik: paylaşım açıklaması kopyala">Kopyala</button></div><p id="p4" class="main">Stok sistemde görünüyor ama rafta bulunamıyorsa sorun kayıttadır. Raf adresi ve barkodla çalışan bir düzende arama yerini doğrulamaya bırakır.
-
-#StokYönetimi #DepoYönetimi</p></div>
-<div class="creative"><h3>Görsel / video konsepti</h3><p>15 saniye. İlk sahnede dağınık kolilerde ürün arayan el (kurgu çekim), ikinci sahnede raf etiketi ve barkod okuma.</p></div>
-</article>
-<article class="card" id="icerik-5">
-<header><span class="num">05</span><div><h2>Kampanya öncesi operasyon kontrolü</h2><p class="aud">Instagram · LinkedIn</p></div><span class="fmt fmt-gonderi">Gönderi</span></header>
-<div class="field"><div class="fh"><h3>Görsel üzerindeki metin</h3><button type="button" class="copy" data-target="g5" aria-label="5. içerik: görsel üzerindeki metin kopyala">Kopyala</button></div><p id="g5" class="visual">İndirim başlamadan 5 kontrol:
-Stok sayımı
-Paketleme malzemesi
-Çok satanların raf yeri
-Kargo çıkış saati
-Sorun anında aranacak kişi</p></div>
-<div class="field"><div class="fh"><h3>Paylaşım açıklaması</h3><button type="button" class="copy" data-target="p5" aria-label="5. içerik: paylaşım açıklaması kopyala">Kopyala</button></div><p id="p5" class="main">Kampanya planı yalnızca reklam bütçesinden ibaret değil. Sipariş yağdığında işleyecek düzeni önceden kurun. Ekibinizle paylaşmak için kaydedin.
-
-#KampanyaDönemi #ETicaret #Lojistik</p></div>
-<div class="creative"><h3>Görsel / video konsepti</h3><p>Tek görsel, kontrol listesi düzeni. Arkada hafif bulanık depo fotoğrafı, önde beyaz liste kartı.</p></div>
-</article>
-<article class="card" id="icerik-6">
-<header><span class="num">06</span><div><h2>Komple mi, parsiyel mi?</h2><p class="aud">Instagram · LinkedIn</p></div><span class="fmt fmt-carousel">Carousel</span></header>
-<div class="field"><div class="fh"><h3>Görsel üzerindeki metin</h3><button type="button" class="copy" data-target="g6" aria-label="6. içerik: görsel üzerindeki metin kopyala">Kopyala</button></div><p id="g6" class="visual">Kapak: Komple mi, parsiyel mi?
+<article class="card" id="icerik-8">
+<header><span class="num">08</span><div><h2>Komple mi, parsiyel mi?</h2><p class="aud">Instagram · LinkedIn</p></div><span class="fmt fmt-carousel">Carousel</span></header>
+<div class="field"><div class="fh"><h3>Görsel üzerindeki metin</h3><button type="button" class="copy" data-target="g8" aria-label="8. içerik: görsel üzerindeki metin kopyala">Kopyala</button></div><p id="g8" class="visual">Kapak: Komple mi, parsiyel mi?
 2: Yükünüz aracın ne kadarını dolduruyor?
 3: Teslim tarihi ne kadar esnek?
 4: Ürün aktarmaya uygun mu?
 5: Komple: araç size ayrılır, doğrudan gider.
 6: Parsiyel: araç ve maliyet paylaşılır.</p></div>
-<div class="field"><div class="fh"><h3>Paylaşım açıklaması</h3><button type="button" class="copy" data-target="p6" aria-label="6. içerik: paylaşım açıklaması kopyala">Kopyala</button></div><p id="p6" class="main">Her yük için tam araç gerekmez. Hacim, teslim tarihi ve ürün yapısı doğru yöntemi belirler. Teklif isterken bu üç bilgiyi paylaşmanız süreci kolaylaştırır.
+<div class="field"><div class="fh"><h3>Paylaşım açıklaması</h3><button type="button" class="copy" data-target="p8" aria-label="8. içerik: paylaşım açıklaması kopyala">Kopyala</button></div><p id="p8" class="main">Her yük için tam araç gerekmez. Hacim, teslim tarihi ve ürün yapısı doğru yöntemi belirler. Teklif isterken bu üç bilgiyi paylaşmanız süreci kolaylaştırır.
 
 #Taşımacılık #ParsiyelTaşımacılık #FTL</p></div>
-<div class="creative"><h3>Görsel / video konsepti</h3><p>Üstten araç kasası çizimi: ilk sayfalarda doluluk oranı değişir. Camgöbeği vurgu, sade ikonlar.</p></div>
+<div class="creative"><h3>Görsel konsepti</h3><p>Üstten araç kasası çizimi: ilk sayfalarda doluluk oranı değişir. Camgöbeği vurgu, sade ikonlar.</p></div>
 </article>
-<article class="card" id="icerik-7">
-<header><span class="num">07</span><div><h2>Araç gelmeden yük hazır</h2><p class="aud">Instagram · LinkedIn</p></div><span class="fmt fmt-reels">Reels</span></header>
-<div class="field"><div class="fh"><h3>Görsel üzerindeki metin</h3><button type="button" class="copy" data-target="g7" aria-label="7. içerik: görsel üzerindeki metin kopyala">Kopyala</button></div><p id="g7" class="visual">Araç kapıda.
-Yük hazır mı?
-Depo ve sevkiyat
-aynı planda olunca.</p></div>
-<div class="field"><div class="fh"><h3>Paylaşım açıklaması</h3><button type="button" class="copy" data-target="p7" aria-label="7. içerik: paylaşım açıklaması kopyala">Kopyala</button></div><p id="p7" class="main">Bekleyen araç, çoğu zaman depo ile taşıma ayrı takvimlerle çalıştığında ortaya çıkar. Depolama, sipariş hazırlama ve taşımayı tek planda yürütmek bu kopukluğu azaltır.
-
-#Depolama #Nakliye #TedarikZinciri</p></div>
-<div class="creative"><h3>Görsel / video konsepti</h3><p>20 saniye. Sevkiyat listesi, hazır paletler, rampaya yanaşan araç ve yükleme. Tek renk yazı bantları.</p></div>
-</article>
-<article class="card" id="icerik-8">
-<header><span class="num">08</span><div><h2>Paletlemede sık yapılan hatalar</h2><p class="aud">Instagram · LinkedIn</p></div><span class="fmt fmt-carousel">Carousel</span></header>
-<div class="field"><div class="fh"><h3>Görsel üzerindeki metin</h3><button type="button" class="copy" data-target="g8" aria-label="8. içerik: görsel üzerindeki metin kopyala">Kopyala</button></div><p id="g8" class="visual">Kapak: Hasar çoğu zaman yolda değil, palette başlar
-2: Ağır koli üstte
-3: Paletten taşan koli
-4: Arada boşluk bırakan dizilim
-5: Palete bağlanmamış streç
-6: Etiketi içe bakan koli</p></div>
-<div class="field"><div class="fh"><h3>Paylaşım açıklaması</h3><button type="button" class="copy" data-target="p8" aria-label="8. içerik: paylaşım açıklaması kopyala">Kopyala</button></div><p id="p8" class="main">Doğru paletleme, yükün araçta ve rafta güvenle durmasını sağlar. Her hatanın karşısında doğrusunu gösterdik. Sevkiyat ekibinizle paylaşın.
-
-#Paletleme #Sevkiyat #LojistikBilgisi</p></div>
-<div class="creative"><h3>Görsel / video konsepti</h3><p>Her sayfa ikiye bölünür: solda yanlış, sağda doğru dizilim. Gerçek depo fotoğrafı kullanılmalı.</p></div>
-</article>
+<h2 class="group">Statik Gönderiler (2)</h2>
 <article class="card" id="icerik-9">
-<header><span class="num">09</span><div><h2>Büyümeden önce ölçülecek 4 gösterge</h2><p class="aud">LinkedIn · Instagram</p></div><span class="fmt fmt-gonderi">Gönderi</span></header>
-<div class="field"><div class="fh"><h3>Görsel üzerindeki metin</h3><button type="button" class="copy" data-target="g9" aria-label="9. içerik: görsel üzerindeki metin kopyala">Kopyala</button></div><p id="g9" class="visual">Operasyonunuzu
+<header><span class="num">09</span><div><h2>Kampanya öncesi operasyon kontrolü</h2><p class="aud">Instagram · LinkedIn</p></div><span class="fmt fmt-gonderi">Statik gönderi</span></header>
+<div class="field"><div class="fh"><h3>Görsel üzerindeki metin</h3><button type="button" class="copy" data-target="g9" aria-label="9. içerik: görsel üzerindeki metin kopyala">Kopyala</button></div><p id="g9" class="visual">İndirim başlamadan 5 kontrol:
+Stok sayımı
+Paketleme malzemesi
+Çok satanların raf yeri
+Kargo çıkış saati
+Sorun anında aranacak kişi</p></div>
+<div class="field"><div class="fh"><h3>Paylaşım açıklaması</h3><button type="button" class="copy" data-target="p9" aria-label="9. içerik: paylaşım açıklaması kopyala">Kopyala</button></div><p id="p9" class="main">Kampanya planı yalnızca reklam bütçesinden ibaret değil. Sipariş yağdığında işleyecek düzeni önceden kurun. Ekibinizle paylaşmak için kaydedin.
+
+#KampanyaDönemi #ETicaret #Lojistik</p></div>
+<div class="creative"><h3>Görsel konsepti</h3><p>Tek görsel, kontrol listesi düzeni. Arkada hafif bulanık depo fotoğrafı, önde beyaz liste kartı.</p></div>
+</article>
+<article class="card" id="icerik-10">
+<header><span class="num">10</span><div><h2>Büyümeden önce ölçülecek 4 gösterge</h2><p class="aud">LinkedIn · Instagram</p></div><span class="fmt fmt-gonderi">Statik gönderi</span></header>
+<div class="field"><div class="fh"><h3>Görsel üzerindeki metin</h3><button type="button" class="copy" data-target="g10" aria-label="10. içerik: görsel üzerindeki metin kopyala">Kopyala</button></div><p id="g10" class="visual">Operasyonunuzu
 dört soruyla ölçün:
 Stok doğruluğu
 Sipariş hazırlama süresi
 Hatalı gönderi oranı
 İade nedenleri</p></div>
-<div class="field"><div class="fh"><h3>Paylaşım açıklaması</h3><button type="button" class="copy" data-target="p9" aria-label="9. içerik: paylaşım açıklaması kopyala">Kopyala</button></div><p id="p9" class="main">Sipariş sayısı artarken operasyonun sağlığını yalnızca ciro göstermez. Bu dört göstergeyi aylık izlemek, sorunun stokta mı, hazırlıkta mı, taşımada mı olduğunu görmenizi sağlar. Siz hangisini takip ediyorsunuz?
+<div class="field"><div class="fh"><h3>Paylaşım açıklaması</h3><button type="button" class="copy" data-target="p10" aria-label="10. içerik: paylaşım açıklaması kopyala">Kopyala</button></div><p id="p10" class="main">Sipariş sayısı artarken operasyonun sağlığını yalnızca ciro göstermez. Bu dört göstergeyi aylık izlemek, sorunun stokta mı, hazırlıkta mı, taşımada mı olduğunu görmenizi sağlar. Siz hangisini takip ediyorsunuz?
 
 #OperasyonelVerimlilik #TedarikZinciri</p></div>
-<div class="creative"><h3>Görsel / video konsepti</h3><p>Dört bölmeli sade bilgi grafiği. Rakam verilmez, her bölmede ölçümün nasıl yapılacağı tek cümleyle yazılır.</p></div>
-</article>
-<article class="card" id="icerik-10">
-<header><span class="num">10</span><div><h2>Konteyner yüklemeden önce</h2><p class="aud">LinkedIn · Instagram</p></div><span class="fmt fmt-reels">Reels</span></header>
-<div class="field"><div class="fh"><h3>Görsel üzerindeki metin</h3><button type="button" class="copy" data-target="g10" aria-label="10. içerik: görsel üzerindeki metin kopyala">Kopyala</button></div><p id="g10" class="visual">Yüklemeden önce bakın:
-Zemin ve duvarlar temiz mi?
-Işık sızdıran delik var mı?
-Kapılar ve contalar sağlam mı?
-İstif planı hazır mı?
-Mühür numarası kaydedildi mi?</p></div>
-<div class="field"><div class="fh"><h3>Paylaşım açıklaması</h3><button type="button" class="copy" data-target="p10" aria-label="10. içerik: paylaşım açıklaması kopyala">Kopyala</button></div><p id="p10" class="main">İhracat yüklemesinde kontrol, ilk koli içeri girmeden başlar. Konteynerin durumunu, istif planını ve mühür kaydını yükleme öncesinde netleştirin.
-
-#İhracat #KonteynerYükleme #Lojistik</p></div>
-<div class="creative"><h3>Görsel / video konsepti</h3><p>30 saniyelik saha videosu. Her kontrol maddesi ilgili yakın çekimle birlikte ekrana gelir.</p></div>
+<div class="creative"><h3>Görsel konsepti</h3><p>Dört bölmeli sade bilgi grafiği. Rakam verilmez, her bölmede ölçümün nasıl yapılacağı tek cümleyle yazılır.</p></div>
 </article>
 </div>
 </section>
@@ -353,7 +371,8 @@ Mühür numarası kaydedildi mi?</p></div>
 <li>Bayi ve e-ticaret sevkiyatlarının aynı stoktan yönetilebilmesi (reklam 5)</li>
 <li>Komple, parsiyel ve dedike araç hizmetleri ile GPS takibi (reklam 7, 8 ve 9)</li>
 <li>20', 40' ve 40' HC konteyner yükleme ve gümrük evrak desteği (reklam 10)</li>
-<li>Sosyal medya çekimleri için depo ve araç görüntülerinin kullanım uygunluğu, raf adresi ve barkod düzeni (içerik 2, 4 ve 7)</li>
+<li>Depoda drone ve kamera çekimi yapılabilmesi; raf adresi ve barkod düzeni (içerik 1, 2 ve 4)</li>
+<li>Konteyner yüklemesinin çekime uygun olduğu gün (içerik 5)</li>
 </ul>
 </section>
 <footer>Bu çalışma onayınıza sunulan taslaktır. Reklam veya paylaşım henüz yayına alınmamıştır.</footer>
@@ -366,6 +385,7 @@ function flash(b,ok){if(!b.dataset.label)b.dataset.label=b.textContent;b.textCon
 document.addEventListener('click',function(ev){
 var b=ev.target.closest('button.copy');if(!b)return;
 var n=b.dataset.all;
+if(b.dataset.card){var s=document.getElementById(b.dataset.card).innerText.split('\n').filter(function(l){l=l.trim();return l!=='Kopyala'&&l!==b.textContent.trim()}).join('\n').replace(/\n{3,}/g,'\n\n').trim();if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s).then(function(){flash(b,true)},function(){flash(b,fallback(s))})}else flash(b,fallback(s));return}
 var t=n?'Ana metin:\n'+text('m'+n)+'\n\nBaşlık: '+text('b'+n)+'\nAçıklama: '+text('a'+n):text(b.dataset.target);
 if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){flash(b,true)},function(){flash(b,fallback(t))})}else flash(b,fallback(t));
 });
